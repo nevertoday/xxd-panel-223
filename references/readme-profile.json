@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 223｜Vintage Engraved Miniature Atlas: breaks a photo into a small set of separate, unconnected miniature motifs — a few representative figures, details, objects, plants or architectural features — each drawn in vintage engraving linework with letterpress or woodcut texture (dark outlines, carved lines, hatching, black blocks, slight ink loss and offset), sparsely arranged so 70–80% of the warm white or ivory page stays empty, using black plus one accent per motif from two or three spot colours drawn from the photo (such as deep wine, petrol teal, ochre gold or ink green), with a few small, light, widely spaced words. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-223 or asks for vintage engraved spot illustrations, miniature motif sheets or old field-guide plates from a photo.",
-  "short_description": "复古雕版微型图集：把照片拆成一组互不相连的小雕版图形，像旧图鉴里的插图页",
+  "short_description": "拆散的黑墨件·木刻版画·博物图鉴：把照片拆成一组互不相连的小雕版图形，像旧图鉴里的插图页",
   "zh-CN": {
-    "name": "复古雕版微型图集",
+    "name": "拆散的黑墨件·木刻版画·博物图鉴",
+    "old_name": "复古雕版微型图集",
+    "open": "刻刀划过木板的沙沙声里，墨落到了米白纸上。原图被拆成几枚散开的小墨画，还点着一两种专色。",
+    "points": [
+      {
+        "title": "耳机成了旧书里的器物",
+        "text": "戴耳机雕像那张有「Same Mind New Sound」，耳机单独画在中间，耳罩刻满和石像一样的排线。靠这层刻线，现代耳机变成了旧书里的器物。",
+        "sample": "sample-07.png"
+      },
+      {
+        "title": "湖水的排线没切直边",
+        "text": "富士山那张排得工整，偏偏湖面没切齐方框。蓝金排线的左右边缘长长短短地断在纸上，参差的线头让波纹顺着纸面散开了。",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "新手写雕版画，常照原图整张重画、涂满颜色。不如把画面拆成几枚不相连的小图件，在纸上拉开距离。每件用墨黑配一两种轮换专色，散着摆也不乱。",
+    "trick_prompt": "将画面拆成几枚不相连的微型雕版图件，稀疏排在米白纸上；用墨黑细排线刻画，每件配一两种专色轮换。",
+    "when": "主角清楚、旁边又有细节能拆开的照片：红墙上的猫、戴耳机的雕像。",
     "tagline": "把照片拆成一组互不相连的小型雕版图形，像旧图鉴里的一页插图。",
     "look": "照片不会画成一整张大图，而是挑出少量最有代表性的主体、局部、动作、器物、植物或建筑特征，分别画成很小、彼此独立的图形，从这些碎片里仍能读出原照片。每个图形都是复古雕版线描，带凸版或木刻的质感：深色轮廓、刻线、排线、黑白块面和一点掉墨、错位。底是暖白或象牙纸色，约七到八成空着，小图形稀疏错落。每个图形通常只用黑色加一个从照片里提炼的强调色，如深酒红、石油蓝青、赭金或墨绿，不同图形轮换着用。留白里有几处小字号、轻字重的字词。",
     "traits": ["小型独立图形", "七八成留白", "雕版线描", "黑加一强调色", "稀疏编辑文字"],
