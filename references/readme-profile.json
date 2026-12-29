@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 223｜Vintage Engraved Miniature Atlas: breaks a photo into a small set of separate, unconnected miniature motifs — a few representative figures, details, objects, plants or architectural features — each drawn in vintage engraving linework with letterpress or woodcut texture (dark outlines, carved lines, hatching, black blocks, slight ink loss and offset), sparsely arranged so 70–80% of the warm white or ivory page stays empty, using black plus one accent per motif from two or three spot colours drawn from the photo (such as deep wine, petrol teal, ochre gold or ink green), with a few small, light, widely spaced words. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-223 or asks for vintage engraved spot illustrations, miniature motif sheets or old field-guide plates from a photo.",
+  "skill_description": "XXD Panel 223｜Scattered Ink Motifs · Woodcut Print · Natural History Plate: breaks a photo into a small set of separate, unconnected miniature motifs — a few representative figures, details, objects, plants or architectural features — each drawn in vintage engraving linework with letterpress or woodcut texture (dark outlines, carved lines, hatching, black blocks, slight ink loss and offset), sparsely arranged so 70–80% of the warm white or ivory page stays empty, using black plus one accent per motif from two or three spot colours drawn from the photo (such as deep wine, petrol teal, ochre gold or ink green), with a few small, light, widely spaced words. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-223 or asks for vintage engraved spot illustrations, miniature motif sheets or old field-guide plates from a photo. Formerly Vintage Engraved Miniature Atlas.",
   "short_description": "拆散的黑墨件·木刻版画·博物图鉴：把照片拆成一组互不相连的小雕版图形，像旧图鉴里的插图页",
   "zh-CN": {
     "name": "拆散的黑墨件·木刻版画·博物图鉴",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Vintage Engraved Miniature Atlas",
+    "name": "Scattered Ink Motifs · Woodcut Print · Natural History Plate",
+    "old_name": "Vintage Engraved Miniature Atlas",
+    "open": "As a carving knife scrapes across wood, ink lands on warm ivory paper. The original photo breaks into a few scattered little ink drawings, picked out with one or two spot colours.",
+    "points": [
+      {
+        "title": "Headphones as old-book artefacts",
+        "text": "In the statue image, with its line “Same Mind New Sound”, the headphones are drawn separately in the centre. The earcups are filled with the same hatching as the stone statue. Those carved lines turn modern headphones into an object from an old book.",
+        "sample": "sample-07.png"
+      },
+      {
+        "title": "The lake lines break free",
+        "text": "In the Mount Fuji image, everything is neatly arranged, but the lake isn't trimmed to a tidy rectangle. Its blue and gold hatching trails off at uneven lengths on both sides, letting the ripples fan out across the paper.",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "Beginners often redraw the whole original image as a woodcut print and fill it with colour. Try breaking the scene into a few separate little motifs, spaced apart on the paper. Give each one ink black and one or two spot colours, alternating the spot colours from one motif to the next; the scattered layout still feels ordered.",
+    "trick_prompt": "Break the image into several separate miniature woodcut motifs, sparsely arranged on warm ivory paper; render them in fine ink-black hatching, giving each motif one or two spot colours, alternated across the set.",
+    "when": "Photos with a clear subject and details that can be pulled apart: a cat on a red wall, and a statue wearing headphones.",
     "tagline": "Breaks a photo into a set of separate tiny engraved motifs, like a page from an old field guide.",
     "look": "Instead of one large picture, a few of the most telling elements in your photo, such as a figure, a detail, a gesture, an object, a plant or a piece of architecture, are each drawn as a tiny, stand-alone motif, and together these fragments still let you read the original. Every motif is vintage engraving linework with a letterpress or woodcut feel: dark outlines, carved lines, hatching, black blocks and a little ink loss or offset. The ground is warm white or ivory paper with seventy to eighty percent left empty and the motifs sparsely scattered. Each motif usually uses just black plus one accent drawn from the photo, such as deep wine, petrol teal, ochre gold or ink green, rotated across the set. A few small, light words sit in the white space.",
     "traits": ["Tiny separate motifs", "Seventy to eighty percent white", "Engraving linework", "Black plus one accent", "Sparse editorial text"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "レトロ版画のミニ図鑑",
-    "tagline": "写真を、互いにつながらない小さな版画の図にばらし、古い図鑑の一頁のようにします。",
+    "name": "散らばる墨の小図・木版画・博物図鑑",
+    "old_name": "レトロ版画のミニ図鑑",
+    "open": "木板を刻む刃のサクサクという音。生成り色の紙に墨が落ちます。元の写真は、離れて並ぶ小さな墨の図版に分かれ、特色が1、2色添えられています。",
+    "points": [
+      {
+        "title": "ヘッドホンが古書の器物図版に",
+        "text": "ヘッドホンを着けた彫像の絵には「Same Mind New Sound」（同じ心、新しい音）とあります。ヘッドホンは中央に単独で描かれ、イヤーカップには石像と同じハッチングが刻まれています。この刻線のおかげで、現代のヘッドホンが古書に載る器物のように見えてきます。",
+        "sample": "sample-07.png"
+      },
+      {
+        "title": "湖面のハッチングは端をそろえず",
+        "text": "富士山の絵は整然としていますが、湖面だけは四角い枠に切りそろえていません。青と金のハッチングは左右の端が紙の上で長短ばらばらに途切れ、その不ぞろいな線の先から波紋が紙面へ広がっていきます。",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "木版画を初めて描くときは、元の写真を1枚まるごと描き直し、色を塗り尽くしがちです。画面を、つながらない小さな図版に分けて、紙の上に間隔をあけて置いてみましょう。それぞれを墨黒と1〜2色の特色で描き、小図ごとに特色を入れ替えれば、散らしてもまとまりが出ます。",
+    "trick_prompt": "画面を、つながらない小さな木版画風の図版に分け、生成り色の紙の上にまばらに配置。墨黒の細かなハッチングで描き、それぞれに1、2色の特色を交互に使う。",
+    "when": "主役がはっきりしていて、そばに切り分けられる細部もある写真：赤い壁の猫、ヘッドホンを着けた彫像。",
+    "tagline": "写真を、互いにつながらない小さな木版画風の図版に分け、古い博物図鑑の挿絵のように見せます。",
     "look": "写真を一枚の大きな絵にはせず、いちばん象徴的な人物、部分、動き、道具、植物、建物の特徴をいくつか選び、それぞれをごく小さな独立した図にします。かけらの集まりからでも元の写真が読み取れます。どの図もレトロな彫版の線描で、凸版や木版の質感があります。濃い輪郭、彫り線、ハッチング、黒い面、わずかなかすれやずれ。地は暖かな白か象牙色の紙で、七〜八割は空け、小さな図をまばらに配します。ひとつの図には基本的に黒と強調色ひとつだけを使い、強調色は写真から取った深いワインレッド、石油のような青緑、黄土の金、墨緑などを図ごとに入れ替えます。余白には小さく軽い文字が少し入ります。",
-    "traits": ["独立した小さな図", "七〜八割の余白", "彫版の線描", "黒と強調色ひとつ", "まばらな文字"],
+    "traits": ["小さく独立した図版", "余白は7〜8割", "木版画の線描", "黒にアクセントカラーを1色", "控えめな編集文字"],
     "good": [
       "細部が多く、いくつかの物を取り出せる写真：朝食のテーブル、庭の一角、工房",
       "特徴的な道具や要素がある場面：古い通り、市場の屋台、キャンプ",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "레트로 판화 미니 도감",
-    "tagline": "사진을 서로 이어지지 않는 작은 판화 그림 여러 개로 나누어 옛 도감의 한 페이지처럼 만듭니다.",
+    "name": "흩어진 먹빛 조각 · 목판화 · 박물 도감",
+    "old_name": "레트로 판화 미니 도감",
+    "open": "조각칼이 나무판을 사각사각 긋고, 먹이 미색 종이에 내려앉아요. 원본 사진을 띄엄띄엄 흩어진 작은 먹 그림 몇 점으로 나누고, 별색 한두 가지를 콕 찍어요.",
+    "points": [
+      {
+        "title": "옛 책 속 기물이 된 헤드폰",
+        "text": "헤드폰을 쓴 조각상 그림에는 'Same Mind New Sound'(같은 마음, 새로운 소리)가 있어요. 헤드폰은 가운데 따로 그리고, 이어컵에는 석상과 같은 해칭을 가득 넣었어요. 이 판각선 덕분에 현대적인 헤드폰이 옛 책 속 기물처럼 보여요.",
+        "sample": "sample-07.png"
+      },
+      {
+        "title": "네모 테두리를 벗어난 호수 해칭",
+        "text": "후지산 그림은 가지런히 배치했지만, 호수 면은 사각 테두리에 맞춰 자르지 않았어요. 파랑과 금빛이 섞인 해칭의 좌우 끝이 종이 위에서 길고 짧게 끊겨요. 들쭉날쭉한 선 끝이 물결을 종이 위에 퍼뜨려요.",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "처음 판화를 그릴 때는 원본 사진 전체를 그대로 다시 그리고 색을 꽉 채우기 쉬워요. 그림을 서로 이어지지 않는 작은 조각 몇 점으로 나누고 종이 위에 간격을 두고 배치해 보세요. 각 조각에 먹색과 번갈아 쓰는 별색 한두 가지를 쓰면, 흩어 놓아도 어수선하지 않아요.",
+    "trick_prompt": "그림을 서로 이어지지 않는 작은 목판화 조각 몇 점으로 나누어 미색 종이 위에 드문드문 배치, 먹색의 가는 해칭으로 표현하고 각 조각에는 별색 한두 가지를 번갈아 사용하기",
+    "when": "주인공이 분명하고 주변에 따로 떼어 그릴 세부 요소가 있는 사진: 붉은 벽 위의 고양이, 헤드폰을 쓴 조각상.",
+    "tagline": "사진을 서로 이어지지 않는 작은 목판화 이미지 여러 점으로 나누어 오래된 도감의 한 페이지처럼 보이게 해요.",
     "look": "사진을 한 장의 큰 그림으로 그리지 않고, 가장 대표적인 인물, 부분, 동작, 도구, 식물, 건축 특징 몇 가지를 골라 각각 아주 작은 독립 그림으로 만듭니다. 이 조각들만으로도 원래 사진을 읽어낼 수 있습니다. 모든 그림은 레트로 판화 선묘에 활판이나 목판 질감이 있어, 짙은 윤곽, 새김선, 해칭, 검은 면, 약간의 잉크 빠짐과 어긋남이 보입니다. 바탕은 따뜻한 흰색이나 상아색 종이로 7~8할을 비워 두고, 작은 그림들을 드문드문 배치합니다. 그림 하나에는 보통 검정과 강조색 하나만 쓰며, 강조색은 사진에서 뽑은 짙은 와인색, 석유빛 청록, 황토빛 금색, 먹초록 등을 그림마다 돌려 씁니다. 여백에는 작고 가벼운 글자가 조금 들어갑니다.",
-    "traits": ["작은 독립 그림", "7~8할 여백", "판화 선묘", "검정과 강조색 하나", "드문 편집 글자"],
+    "traits": ["작은 독립 그래픽", "여백 70~80%", "목판화 선묘", "검정에 강조색 하나", "성기게 배치한 편집 문구"],
     "good": [
       "세부가 많아 여러 사물을 뽑아낼 수 있는 사진: 아침 식탁, 정원 한 구석, 작업실",
       "특징적인 도구나 요소가 있는 장면: 오래된 골목, 시장 노점, 캠핑",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "أطلس منمنمات محفورة عتيق",
-    "tagline": "يفكك الصورة إلى مجموعة من رسوم محفورة صغيرة منفصلة، كأنها صفحة من دليل علمي قديم.",
+    "name": "شذرات حبر متناثرة · حفر على الخشب · أطلس طبيعة مصوّر",
+    "old_name": "أطلس منمنمات محفورة عتيق",
+    "open": "مع خشخشة مرور الإزميل على لوح الخشب، يسقط الحبر على ورق بلون أبيض مائل إلى العاجي. تتفرق الصورة الأصلية إلى بضع رسومات صغيرة بالحبر، تتخللها لمسات من لون واحد أو لونين من ألوان الطباعة الخاصة.",
+    "points": [
+      {
+        "title": "سماعات تبدو كقطعة أثرية في كتاب قديم",
+        "text": "في صورة التمثال الذي يرتدي سماعات، تظهر عبارة «Same Mind New Sound» (العقل نفسه، وصوت جديد). رُسمت السماعات وحدها في الوسط، ونُقشت أغطية الأذن بخطوط الحفر نفسها التي على التمثال. بهذه الخطوط المحفورة، تبدو السماعات الحديثة كأنها أداة من كتاب قديم.",
+        "sample": "sample-07.png"
+      },
+      {
+        "title": "خطوط البحيرة لا تنتهي عند حافة مستقيمة",
+        "text": "في صورة جبل فوجي، تبدو الخطوط مرتبة، لكن سطح البحيرة لا ينتهي عند حافة إطار مستقيمة. تنقطع أطراف خطوط التهشير الزرقاء والذهبية يميناً ويساراً على الورق بأطوال متفاوتة، فتنتشر التموجات على سطحه.",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "عندما يحاول المبتدئون رسم صورة بأسلوب الحفر على الخشب، كثيراً ما يعيدون رسمها كاملة ويملؤونها بالألوان. من الأفضل تفكيك المشهد إلى بضع وحدات تصويرية صغيرة منفصلة عن بعضها، وترك مسافات بينها على الورق. استخدم في كل قطعة الحبر الأسود مع لون واحد أو لونين من ألوان الطباعة الخاصة بالتناوب؛ وهكذا لا تبدو الرسومات المتفرقة مبعثرة.",
+    "trick_prompt": "فكّك المشهد إلى بضع قطع مصوّرة صغيرة بأسلوب الحفر، غير متصلة ومرتبة بتباعد على ورق بلون أبيض مائل إلى العاجي؛ استخدم خطوط تهشير دقيقة بالحبر الأسود، وأضف إلى كل قطعة لوناً واحداً أو لونين من ألوان الطباعة الخاصة بالتناوب.",
+    "when": "يناسب هذا الأسلوب الصور التي يكون فيها الموضوع الرئيسي واضحاً، وتحيط به تفاصيل يمكن فصلها: قطة على جدار أحمر، أو تمثال يرتدي سماعات.",
+    "tagline": "يحوّل الصورة إلى مجموعة من الرسوم المحفورة الصغيرة والمنفصلة، كأنها صفحة من أطلس مصوّر قديم.",
     "look": "بدلاً من صورة كبيرة واحدة، تُختار بضعة عناصر هي الأكثر دلالة في صورتك، كشخص أو تفصيل أو حركة أو أداة أو نبتة أو ملمح معماري، ويُرسم كل منها زخرفة صغيرة مستقلة، ومن هذه القطع مجتمعة يمكن قراءة الصورة الأصلية. كل زخرفة مرسومة بخطوط الحفر العتيق بملمس الطباعة البارزة أو الخشبية: حدود داكنة وخطوط محفورة وتظليل خطي وكتل سوداء مع قليل من انقطاع الحبر والانزياح. الخلفية ورق أبيض دافئ أو عاجي يبقى سبعون إلى ثمانين في المئة منه فارغاً، والزخارف متناثرة بتباعد. تستخدم كل زخرفة عادة الأسود ولون تأكيد واحداً مستخلصاً من الصورة، مثل الخمري الداكن أو الفيروزي النفطي أو الذهبي المغري أو الأخضر الحبري، يتناوب بين الزخارف. وتظهر في الفراغ كلمات قليلة صغيرة خفيفة.",
-    "traits": ["زخارف صغيرة منفصلة", "سبعون إلى ثمانين في المئة فراغ", "خطوط حفر عتيقة", "الأسود مع لون واحد", "نص تحريري متفرق"],
+    "traits": ["رسوم صغيرة منفصلة", "مساحة بيضاء بنسبة سبعين إلى ثمانين بالمئة", "رسم خطي بالحفر", "أسود مع لون واحد للتأكيد", "نصوص تحريرية قليلة ومتباعدة"],
     "good": [
       "صور غنية بالتفاصيل يمكن استخراج عدة أشياء منها: مائدة فطور، ركن حديقة، ورشة",
       "مشاهد فيها أدوات أو ملامح مميزة: شارع قديم، كشك في سوق، رحلة تخييم",

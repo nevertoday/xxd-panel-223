@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 223｜Vintage Engraved Miniature Atlas
+# XXD Panel 223｜Scattered Ink Motifs · Woodcut Print · Natural History Plate
 
 **Breaks a photo into a set of separate tiny engraved motifs, like a page from an old field guide.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+As a carving knife scrapes across wood, ink lands on warm ivory paper. The original photo breaks into a few scattered little ink drawings, picked out with one or two spot colours.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-07.png" alt="Headphones as old-book artefacts"><br><strong>Headphones as old-book artefacts</strong><br>In the statue image, with its line “Same Mind New Sound”, the headphones are drawn separately in the centre. The earcups are filled with the same hatching as the stone statue. Those carved lines turn modern headphones into an object from an old book.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-09.png" alt="The lake lines break free"><br><strong>The lake lines break free</strong><br>In the Mount Fuji image, everything is neatly arranged, but the lake isn't trimmed to a tidy rectangle. Its blue and gold hatching trails off at uneven lengths on both sides, letting the ripples fan out across the paper.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Beginners often redraw the whole original image as a woodcut print and fill it with colour. Try breaking the scene into a few separate little motifs, spaced apart on the paper. Give each one ink black and one or two spot colours, alternating the spot colours from one motif to the next; the scattered layout still feels ordered.
+
+Copy this line:
+
+> Break the image into several separate miniature woodcut motifs, sparsely arranged on warm ivory paper; render them in fine ink-black hatching, giving each motif one or two spot colours, alternated across the set.
+
+**When to use it:** Photos with a clear subject and details that can be pulled apart: a cat on a red wall, and a statue wearing headphones.
+
+**Formerly:** Vintage Engraved Miniature Atlas<br>**Keywords:** Tiny separate motifs · Seventy to eighty percent white · Engraving linework · Black plus one accent · Sparse editorial text
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 223 prompt.
 
-- **What it looks like:** Instead of one large picture, a few of the most telling elements in your photo, such as a figure, a detail, a gesture, an object, a plant or a piece of architecture, are each drawn as a tiny, stand-alone motif, and together these fragments still let you read the original. Every motif is vintage engraving linework with a letterpress or woodcut feel: dark outlines, carved lines, hatching, black blocks and a little ink loss or offset. The ground is warm white or ivory paper with seventy to eighty percent left empty and the motifs sparsely scattered. Each motif usually uses just black plus one accent drawn from the photo, such as deep wine, petrol teal, ochre gold or ink green, rotated across the set. A few small, light words sit in the white space.
-- **Keywords:** Tiny separate motifs · Seventy to eighty percent white · Engraving linework · Black plus one accent · Sparse editorial text
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
